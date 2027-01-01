@@ -122,7 +122,7 @@ These visualizations make it easier to interpret groundwater behavior and identi
 
 ---
 
-## 🌐 Application Interface
+## 🌐 Application Interface -
 
 The project uses **Flask** to integrate the prediction functionality into a web-based application.
 
